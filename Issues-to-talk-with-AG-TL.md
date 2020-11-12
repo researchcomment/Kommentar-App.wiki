@@ -18,8 +18,6 @@
 > 3.QS-Doku:
 >> Beispiel
 
-> 4.time schedule
->> Should the time that has beed used for learning divided from the time what is used for programmierung/writing userstories?
 
 
 
