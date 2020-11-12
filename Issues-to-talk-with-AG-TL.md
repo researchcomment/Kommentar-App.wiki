@@ -1,7 +1,7 @@
 **# Content:**
 > 1.Registration system(Whether we should deivid User in to simple user and admin(who can public and delete items))
 
-> 2.what is the difference between offiziell/unverbindliche Komment
+> 2.What is the difference between offiziell/unverbindliche Comments
 
 > 3.Should admin delete as well as public the comment, or there will be a europisch Stardard to do it.
 
