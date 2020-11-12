@@ -10,7 +10,7 @@
 **# Organizational:**
 > 1.free time:
 >> Montag 10:00-14:00
->> Friday 10:00-13:00
+>> Friday 10:00-11:30
 
 > 2.AG Erste Treffen:
 >> 17.11 11:30
