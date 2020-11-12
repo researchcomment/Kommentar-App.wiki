@@ -1,17 +1,18 @@
 **# Content:**
->1.Registration system(Whether we should deivid User in to simple user and admin(who can public and delete items))
->2.what is the difference between offiziell/unvervindlich Komment
->3.Should admin delete as well as public the comment, or there will be a europisch Stardard to do it.
->4.Can other users see the private comment?
+> 1.Registration system(Whether we should deivid User in to simple user and admin(who can public and delete items))
+
+> 2.what is the difference between offiziell/unvervindlich Komment
+> 3.Should admin delete as well as public the comment, or there will be a europisch Stardard to do it.
+> 4.Can other users see the private comment?
 
 **# Organizational:**
->1.free time:
->>Montag 10:00-14:00
->>Friday 10:00-13:00
->2.AG Erste Treffen:
->>17.11 11:30
->3.QS-Doku:
->>Beispiel
+> 1.free time:
+>> Montag 10:00-14:00
+>> Friday 10:00-13:00
+> 2.AG Erste Treffen:
+>> 17.11 11:30
+> 3.QS-Doku:
+>> Beispiel
 
 
 
