@@ -48,7 +48,7 @@
 
 # delete one Comment:
 
->       ## Describe:
+> 	## Decribe
 > 		while click delete buuton on one comment 
 > 		delete item in the database 
 
