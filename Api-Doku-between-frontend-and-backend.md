@@ -1,10 +1,10 @@
 # simple version publish:
 
-> 	## Describe
+> 	Describe
 > 		while frontend do the "search"
 > 		return all the works (only name,id, simple discribe, picture (option)) that contain such keyword, 
 
-> 	## message input:
+> 	message input:
 > 		keyword
 
 > 	## message output:
