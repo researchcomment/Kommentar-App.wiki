@@ -19,7 +19,7 @@
 >> Beispiel
 
 > 4.E-mail:
->> PROJECTbp_2020
+>> projectbs2020.commit@gmail.com
 
 
 
