@@ -1,9 +1,7 @@
 **# Content:**
-> 1.Sollte Feedback von jeweilige veröffentlichte Kommentar auch nicht löschbar?
-
-> 2.Ist Feedback von jeweilige Kommentar zu veröffentlichen?
-
-> 3.Bedeutet Feedback hier auch Kommentaren oder nur Bewertungen(dafür dagegen oder 1-5 Sterne)
+> 1.Bedeutet Feedback hier auch Kommentaren oder nur Bewertungen(dafür dagegen oder 1-5 Sterne)
+>> 1a.Sollte Feedback von jeweilige veröffentlichte Kommentar auch nicht löschbar?
+>> 2a.Hat einen Feedback auch Feedback?
 
 **# Organizational:**
 > 1.free time:
